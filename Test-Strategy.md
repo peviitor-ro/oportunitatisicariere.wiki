@@ -57,7 +57,7 @@ Testing will not include:
 ### &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;During Test Execution, the GitHub project named Test Cases will be used to capture all test results. 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Should the test case fail, the status will be changed to “Failed”. Any divergence between expected and actual results will be regarded as an issue. The issue will be raised to the corresponding developer GitHub <Issues> section and have its label set to “bug”, after describing it using the bug template.
 
-### 9.1 Bug Lifecycle
+### Bug Lifecycle
 <img width="561" alt="Screenshot 2023-12-12 at 19 43 45" src="https://github.com/peviitor-ro/qa/assets/129664856/2fdc430c-8408-400b-b7d1-d079a4fab23a">
 
 
