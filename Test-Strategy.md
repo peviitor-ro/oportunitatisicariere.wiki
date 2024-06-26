@@ -63,11 +63,16 @@ Testing will not include:
 
 | Status | Meaning |
 |----------------------|---------|
-| Not Run                 | Test case ready to run. |
-| PASS               | Test case pass. |
-| FAIL                | Test case fail. |
-| Blocked          | The test case cannot be executed. |
-| In Progress           | Test case running. |
+| New                  | A bug has been identified. |
+| Assign               | A person is assigned to fix the bug. |
+| Open                 | The bug is in the queue to be implemented or worked on. |
+| Duplicate           | The bug is investigated, and it's found to be the same as another bug. |
+| Rejected            | The bug is considered not important or not affecting the user’s experience. |
+| Deferred            | The bug is postponed and scheduled for fixing in a future release. |
+| Fixed               | The developer has fixed the bug. |
+| Retesting           | The fixed bug is being tested to ensure the issue is resolved. |
+| Reopened            | If the bug persists or reoccurs after being marked as fixed. |
+| Closed              | The bug is considered fixed, and the issue is closed. | 
 
 ### Team 
 
