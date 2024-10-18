@@ -9,6 +9,10 @@ TITLE:
 - text-align:center
 - dimension : H2
 
+INFO TEXT
+- font-size : 1.6 rem
+- text-align: left
+
 "Cum poti ajuta tu" section: 
 
 "De ce sa ajuti" section:
