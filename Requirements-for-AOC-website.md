@@ -3,10 +3,11 @@ Header:
 
 "Misiunea noastra" section: 
 
-TITLE: - the padding between the title and elements next to it is : padding: 2.4rem 0 2rem;
-       - the font-family for the text : Roboto
-       - text-align:center
-       - dimension : H2
+TITLE: 
+- the padding between the title and elements next to it is : padding: 2.4rem 0 2rem;
+- the font-family for the text : Roboto
+- text-align:center
+- dimension : H2
 
 "Cum poti ajuta tu" section: 
 
