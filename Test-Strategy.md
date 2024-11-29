@@ -5,6 +5,7 @@ Testing the presentation site for the Oportunități și Cariere Association inv
 #### 1. Functional Testing
 1.1. **Navigation**
    - Main menu testing: Verify that all menu links are functional and lead to the appropriate pages.
+   - Back to top button
 
 1.2. **Interactive Features**
    - Search: Test the search function to ensure that the results are relevant.
@@ -83,7 +84,24 @@ Testing will not include:
 |                | Bogdan Dumitrache              |
 |                | Georgiana Redenstein             |
 |                | Melinte Camelia               |
-|                | Bianca Jianu          |
+|                | Bianca Jianu    
+      |            Carmen Ut
+                   Loredana Pelle
+                   Loredana Franciuc
+                    Andreea Dima
+                   Cristina Apostol
+                   Livia Hriscu
+                   Ana Maria Talmacel
+                   Fabian Alexandru Barna
+                   Andrei Marin
+                   Caterina Bocaniciu
+                   Radu Spatacean
+                   Radu 
+                   Popa Daniela
+                   Alexandra Meghesan
+                   Georgiana Radu
+                   Lucian 
+
 
 ### Enviroments
 
