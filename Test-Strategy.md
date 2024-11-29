@@ -116,6 +116,8 @@ Testing will not include:
 ### Tools
 - GitHub[ Test Cases](https://web.testquality.com/site/peviitor/project/12763/tests)
 - GitHub Issues
+-Jira 
+-Xray
 
 ### Deliverables
 ### Test Strategy
@@ -143,3 +145,6 @@ Testing will not include:
 ### Bug Report
 
 - A Bug Report, also known as a Defect Report, details information about a discovered issue or bug in the software. It is essential for communication between testers and developers, providing clear and structured information about the defect.
+
+   Test execution Report
+   Test coverage
