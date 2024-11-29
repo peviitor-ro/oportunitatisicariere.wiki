@@ -21,7 +21,9 @@ INFO TEXT
 
 
 Footer:
+
 -some css styles for the footer section : 
+
   padding: 11.2rem 8rem 3.2rem 8rem;
   display: flex;
   justify-content: center;
@@ -30,6 +32,7 @@ Footer:
   gap: 5.2rem;
 
 - some css styles for links and text : 
+
   .footer-social {
     &__links {
       list-style-type: none;
