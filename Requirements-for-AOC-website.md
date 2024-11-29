@@ -20,7 +20,7 @@ INFO TEXT
 "Echipa" section:
 
 
-Footer:
+FOOTER:
 
 -some css styles for the footer section : 
 
