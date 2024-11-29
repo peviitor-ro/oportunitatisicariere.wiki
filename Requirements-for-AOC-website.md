@@ -1,4 +1,4 @@
-Header:
+HEADER:
 
 
 "Misiunea noastra" section: 
