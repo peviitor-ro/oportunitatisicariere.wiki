@@ -100,7 +100,8 @@ Testing will not include:
                    Popa Daniela
                    Alexandra Meghesan
                    Georgiana Radu
-                   Lucian 
+                   Lucian Lodin
+                   Roxana Danalache
 
 
 ### Enviroments
